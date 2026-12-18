@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "@fontsource/orbitron/600.css";
+@import "@fontsource/orbitron/800.css";
+@import "@fontsource/russo-one/400.css";
+
+@theme {
+  --font-arcade: "Russo One", "Orbitron", system-ui, sans-serif;
+  --font-digital: "Orbitron", "Russo One", monospace;
+  --color-neon: #ff3d9a;
+  --color-cyan: #38f0ff;
+  --color-sun: #ffc23a;
+  --color-ink: #0c0820;
+}
+html, body, #root { height: 100%; margin: 0; background: #0c0820; color: #fff; overflow: hidden; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; font-family: var(--font-arcade); }
+canvas { display: block; touch-action: none; }
+.title-grad { background: linear-gradient(180deg, #fff 8%, #ffd36b 40%, #ff3d9a 90%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 3px 0 #5a1166) drop-shadow(0 0 18px rgba(255,61,154,.55)); }
+.panel { background: linear-gradient(180deg, rgba(20,10,48,.78), rgba(12,8,32,.78)); border: 1px solid rgba(255,255,255,.14); border-radius: 14px; backdrop-filter: blur(6px); }
+.digital { font-family: var(--font-digital); font-weight: 800; font-variant-numeric: tabular-nums; }
+.scan::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(0,0,0,.14) 0 1px, transparent 1px 3px); mix-blend-mode: multiply; }
+.btn-press:active { transform: translateY(2px) scale(.98); }
+.hud-safe { padding-left: max(12px, env(safe-area-inset-left)); padding-right: max(12px, env(safe-area-inset-right)); padding-top: max(8px, env(safe-area-inset-top)); padding-bottom: max(8px, env(safe-area-inset-bottom)); }
+input[type=range] { accent-color: #ff3d9a; width: 100%; }
+::-webkit-scrollbar { width: 8px; } ::-webkit-scrollbar-thumb { background: #ff3d9a88; border-radius: 8px; }
